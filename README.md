@@ -1,0 +1,44 @@
+# YouTube Touch — Kênh phát hành chính thức (Windows 11 & Android)
+
+Đây là trang phân phối các bản cài đặt chính thức của **YouTube Touch** dành cho **Windows 11** và **Android** — ứng dụng xem YouTube giao diện gọn nhẹ, tối ưu màn hình cảm ứng, an toàn cho trẻ em và tích hợp tự động cập nhật.
+
+> **Tải bản cài đặt mới nhất tại mục [Releases](https://github.com/khuongnv/youtube-touch-kiosk-releases/releases/latest)**
+
+---
+
+## Tải về & Cài đặt
+
+| Nền tảng | Định dạng file | Hướng dẫn cài đặt nhanh |
+| :--- | :--- | :--- |
+| **Windows 11 (x64)** | `*-setup.exe` hoặc `*.msi` | Tải file từ mục **Releases** và chạy cài đặt như phần mềm Windows thông thường. |
+| **Android (arm64)** | `*.apk` | Tải file `.apk` về máy, mở file để cài đặt (cấp quyền **Cài đặt ứng dụng không xác định** nếu Android yêu cầu). |
+
+---
+
+## Tính năng nổi bật
+
+### Dùng chung trên cả Windows & Android
+- **Giao diện sạch sẽ, dễ chạm:** Loại bỏ bình luận và các nút thừa dễ bấm nhầm; trình phát tách riêng phần danh sách video liên quan.
+- **Lọc nội dung & Giới hạn độ tuổi:** Tùy chọn mốc tuổi (`3+`, `13+`, `18+` hoặc `Tắt`) và lọc tiêu đề ngoài hệ chữ Latin/tiếng Việt.
+- **Trang chủ & Lịch sử thông minh:** Trang chủ ưu tiên các video được xem nhiều nhất; tab Lịch sử sắp xếp theo thời gian xem gần nhất và cho phép xóa từng video.
+- **Cài đặt bảo vệ trẻ em (`⚙`):** Nhấn giữ nút bánh răng (**`⚙`**) khoảng **0.6 giây** để mở bảng Cài đặt (Chặn quảng cáo, Tự động bỏ qua, Giới hạn độ tuổi, Trượt để khóa màn hình và Trượt để thoát ứng dụng).
+- **Tự động cập nhật:** Ứng dụng tự kiểm tra phiên bản mới từ trang Releases này khi khởi động (hoặc kiểm tra thủ công trong mục Cài đặt).
+
+### Phiên bản Windows 11
+- Chạy toàn màn hình cấp hệ thống (che Taskbar, ẩn thanh tiêu đề), chống chụm/vuốt thoát trang trên màn hình cảm ứng.
+- Tùy chỉnh bố cục lưới video (`4×3` đến `7×4`) và vị trí thanh điều hướng dưới đáy.
+- **Phím tắt cho người lớn:**
+  - `Ctrl + Shift + F`: Bật / tắt chế độ toàn màn hình.
+  - `Ctrl + Shift + L`: Bật / tắt nhanh khóa màn hình trẻ em.
+  - `Ctrl + Shift + Q`: Thoát ứng dụng ngay lập tức.
+- **Khuyến nghị Windows 11:** Vào **Settings > Bluetooth & devices > Touch** và tắt **Three- and four-finger touch gestures** để trẻ không vô tình thu nhỏ cửa sổ khi chạm nhiều ngón tay.
+
+### Phiên bản Android
+- Thiết kế màn hình dọc tối ưu cho điện thoại với **Sidebar** gọn gàng, ô tìm kiếm kèm lịch sử từ khóa và mục Hướng dẫn sử dụng tích hợp sẵn.
+- Hỗ trợ tùy chọn phát âm thanh nền và tự tải/cài đặt bản cập nhật `.apk` mới ngay trong ứng dụng.
+
+---
+
+## Lưu ý
+
+- Ứng dụng phục vụ mục đích **cá nhân, phi thương mại**, không liên kết hay đại diện cho **Google LLC / YouTube**.
