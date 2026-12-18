@@ -1,6 +1,12 @@
-# YouTube Touch — Kênh phát hành chính thức (Windows 11 & Android)
+<p align="center">
+  <img src="assets/icon.png" width="120" height="120" alt="YouTube Touch Icon" />
+</p>
 
-Đây là trang phân phối các bản cài đặt chính thức của **YouTube Touch** dành cho **Windows 11** và **Android** — ứng dụng xem YouTube giao diện gọn nhẹ, tối ưu màn hình cảm ứng, an toàn cho trẻ em và tích hợp tự động cập nhật.
+<h1 align="center">YouTube Touch — Kênh phát hành chính thức (Windows 11 & Android)</h1>
+
+<p align="center">
+  Trang phân phối các bản cài đặt chính thức của <strong>YouTube Touch</strong> dành cho <strong>Windows 11</strong> và <strong>Android</strong> — ứng dụng xem YouTube giao diện gọn nhẹ, tối ưu màn hình cảm ứng, an toàn cho trẻ em và tích hợp tự động cập nhật.
+</p>
 
 > **Tải bản cài đặt mới nhất tại mục [Releases](https://github.com/khuongnv/youtube-touch-kiosk-releases/releases/latest)**
 
